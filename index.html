@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>借勢</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #12100e; overflow: hidden; }
+  body { display: grid; place-items: center; }
+  canvas { width: min(100vw, 177.78vh); height: min(56.25vw, 100vh); display: block; user-select: none; }
+  #panel { position: fixed; top: 16px; right: 16px; width: 300px; padding: 14px 18px; background: #1b1916f2; color: #efe8d8; font: 14px/1.5 "Microsoft JhengHei", sans-serif; border: 1px solid #6d675a; }
+  #panel[hidden] { display: none; }
+  #panel label { display: block; margin: 10px 0; }
+  #panel b { float: right; color: #e9b23c; }
+  #panel input { width: 100%; accent-color: #e9b23c; }
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="panel" hidden>調整手感（按 T 關閉，Esc 繼續戰鬥）</div>
+<script src="src/params.js"></script>
+<script src="src/stances.js"></script>
+<script src="src/sim.js"></script>
+<script src="src/records.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/input.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
